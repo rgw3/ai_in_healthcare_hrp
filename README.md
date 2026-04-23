@@ -156,7 +156,7 @@ If you use this code or evaluation framework, please cite:
                Clinical Trial Summaries for Multi-Stakeholder Audiences},
   year      = {2026},
   note      = {UT Austin MSAI High Risk Project},
-  url       = {https://github.com/rocketwilliams/HRP}
+  url       = {https://github.com/rgw3/ai_in_healthcare_hrp}
 }
 ```
 
